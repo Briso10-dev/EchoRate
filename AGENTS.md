@@ -25,8 +25,7 @@ Intermediate defense: 2027-01-14.
 
 ## Commands
 - Install: python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
-- Install test dependencies (in the activated venv): python -m pip install -r requirements-dev.txt
-- Test: python -m pytest
+- Test: pytest
 
 ## Current milestone
 M0: clean repo skeleton. No behavior change to existing scripts.
