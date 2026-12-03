@@ -77,6 +77,13 @@ Si vous utilisez `.env`, copiez `.env.example` en `.env` puis remplacez sa
 valeur. Une clé RapidAPI (`RAPIDAPI_KEY`) ne fonctionne pas avec StayAPI :
 elle doit être remplacée par la clé obtenue sur StayAPI.
 
+Pour lancer les tests locaux (sans clé API ni appel à StayAPI) :
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest
+```
+
 Test d'un seul hôtel et de 20 avis :
 
 ```bash
