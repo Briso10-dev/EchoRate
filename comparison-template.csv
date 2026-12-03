@@ -1,0 +1,3 @@
+source,hotel_test,location_id,hotel_identifiable,reviews_retrieved,total_review_count,rating_observed_in_sample,review_id,review_text,review_date,review_language,sub_ratings,owner_response,pagination,notes
+TripAdvisor,B&B Hotel Nantes Aéroport,1236515,yes,20,unknown,2.85,yes,yes,yes,en,"value;rooms;location;cleanliness;service;sleep quality",0 of 20,yes,"The JSON contains review-level data. Global hotel rating and total review count require the hotel-info request."
+TripAdvisor,The Savoy,187686,yes,20,unknown,4.95,yes,yes,yes,en,not consistently present,20 of 20,yes,"Control sample. The JSON contains review-level data, but hotel metadata requires the hotel-info request."
