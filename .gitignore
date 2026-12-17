@@ -24,3 +24,6 @@ __pycache__/
 !/data/raw/.gitkeep
 !/data/clean/.gitkeep
 !/data/enriched/.gitkeep
+data/cache/
+data/processed/
+stayapi_usage.json
