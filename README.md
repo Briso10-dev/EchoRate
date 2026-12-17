@@ -59,3 +59,6 @@ python scripts/normalize_tripadvisor.py 187686
 Les dossiers `data/raw/`, `data/clean/` et `data/enriched/` sont réservés à la
 future organisation du pipeline. Les commandes ci-dessus utilisent encore
 les chemins indiqués pour chaque étape.
+
+## Contribuer
+`main` est protégé ; on travaille sur des branches et des Pull Requests. Détails dans [CONTRIBUTING.md](CONTRIBUTING.md).
